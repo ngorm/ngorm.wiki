@@ -1,4 +1,3 @@
-# quick guide to start using ngorm
 
 # Getting started
 
