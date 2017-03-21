@@ -12,3 +12,10 @@ type Foo struct {
 	Stuff string
 }
 ```
+Will print
+
+```sql
+BEGIN TRANSACTION; 
+	CREATE TABLE foos (id int,stuff string ) ;
+COMMIT;
+```
