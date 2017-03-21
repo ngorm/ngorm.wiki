@@ -7,8 +7,8 @@ Enjoy!
 ## Table of contents
 
 - [Getting started](https://github.com/ngorm/ngorm/wiki/Getting-started)
-   - [Installation](#installation)
-   - [Connecting to databases](#connecting-to-a-database)
+   - [Installation](https://github.com/ngorm/ngorm/wiki/Getting-started#installation)
+   - [Connecting to databases](https://github.com/ngorm/ngorm/wiki/Getting-started#connecting-to-a-database)
  - [Migrations](#migrations)
  - [Create](#create)
  - [Query](#query)
