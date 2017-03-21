@@ -9,7 +9,7 @@ Enjoy!
 - [Getting started](https://github.com/ngorm/ngorm/wiki/Getting-started)
    - [Installation](https://github.com/ngorm/ngorm/wiki/Getting-started#installation)
    - [Connecting to databases](https://github.com/ngorm/ngorm/wiki/Getting-started#connecting-to-a-database)
- - [Migrations](#migrations)
+ - [Migrations](https://github.com/ngorm/ngorm/wiki/Migrations)
  - [Create](#create)
  - [Query](#query)
  - [Preload](#preload)
