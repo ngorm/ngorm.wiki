@@ -34,4 +34,5 @@ Enjoy!
    - [find all records ](#logging)
    - [limit the number of results](#sql-building)
 
+- [Compatibility with gorm API ](https://github.com/ngorm/ngorm/wiki/compatibility-with-the-gorm-API)
 
