@@ -3,7 +3,7 @@ NGORM is not intending to be 100% API compatible with gorm. One aspect which ngo
 So, many functions should be familiar with gorm, it is just how they are implemented differs. So, this is the list of API for DB that must pe implemented by ngorm.
 
 I discourage heavy use of chaining.Only when it is necessary to chain then chain.
-- [ ] `DB.AddForeignKey`
+- [x] `DB.AddForeignKey`
 - [x] `DB.AddIndex`
 - [x] `DB.AddUniqueIndex`
 - [x] `DB.Assign`
