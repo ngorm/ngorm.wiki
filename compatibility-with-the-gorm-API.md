@@ -1,0 +1,51 @@
+NGORM is not intending to be 100% API compatible with gorm. One aspect which ngorm emphasis is error handling. Errors must be handled, so any operation that might result into an error returns an error.
+
+So, many functions should be familiar with gorm, it is just how they are implemented differs. So, this is the list of API for DB that must pe implemented by ngorm.
+
+I discourage heavy use of chaining.Only when it is necessary to chain then chain.
+- [ ] `DB.AddForeignKey`
+- [x] `DB.AddIndex`
+- [x] `DB.AddUniqueIndex`
+- [x] `DB.Assign`
+- [ ] `DB.Association`
+- [x] `DB.Attrs`
+- [x] `DB.Automigrate`
+- [x] `DB.CommonDB`
+- [x] `DB.Count`
+- [x] `DB.CreateTable`
+- [x] `DB.Delete`
+- [x] `DB.Dialect`
+- [x] `DB.DropColumn`
+- [x] `DB.DropTable`
+- [x] `DB.DropTableIfExests`
+- [x] `DB.Find`
+- [x] `DB.First`
+- [x] `DB.FirstOrCreate`
+- [x] `DB.FirstOrInit`
+- [x] `DB.Group`
+- [x] `DB.HasTable`
+- [x] `DB.Having`
+- [x] `DB.Set`
+- [x] `DB.Joins`
+- [x] `DB.Last`
+- [x] `DB.Limit`
+- [x] `DB.Model`
+- [ ] `DB.ModifyColumn`
+- [x] `DB.Not`
+- [x] `DB.Offset`
+- [x] `DB.Omit`
+- [x] `DB.Or`
+- [x] `DB.Order`
+- [x] `DB.Pluck`
+- [x] `DB.Preload`
+- [ ] `DB.Related`
+- [x] `DB.RemoveIndex`
+- [x] `DB.Save`
+- [x] `DB.Select`
+- [x] `DB.SingulatTable`
+- [x] `DB.Table`
+- [x] `DB.Update`
+- [x] `DB.UpdateColumn`
+- [x] `DB.UpdateColumns`
+- [x] `DB.Updates`
+- [x] `DB.Where`
