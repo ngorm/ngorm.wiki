@@ -29,4 +29,9 @@ Enjoy!
    - [SQL execution](#sql-execution)
    - [Transactions](#transactions)
 
--
+- [How to](#advanced)
+   - [Add index ](#hooks)
+   - [find all records ](#logging)
+   - [limit the number of results](#sql-building)
+
+
